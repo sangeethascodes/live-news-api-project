@@ -1,0 +1,6 @@
+{
+  "framework": "create-react-app",
+  "installCommand": "cd ReactJs/project/app && npm install",
+  "buildCommand": "cd ReactJs/project/app && npm run build",
+  "outputDirectory": "ReactJs/project/app/build"
+}
